@@ -76,7 +76,7 @@ Shows the best answer to give to meg in player owned ports. Lazyness has reached
 | Overlay  | ✅     | ?      |
 
 # Third party apps
-Apps listed in [Alt1 forum](https://runeapps.org/forums/viewforum.php?id=8)
+Apps listed in [Alt1 forum](https://runeapps.org/forums/viewforum.php?id=8). Please don't list apps that does not use Alt1 API (eg. Nemi Forest) as it should always work
 
 ## [ArchMatCounter](https://zerogwafa.github.io/ArchMatCounter/appconfig.json)
 Tracks Archaeology Materials gained and goals via the chat window.
