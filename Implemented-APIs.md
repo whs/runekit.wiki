@@ -51,8 +51,8 @@
 - [ ] alt1.addOCRFont
 - [x] alt1.capture (67ce199dd294d443af2e989324be2214f25d91d4)
 - [x] alt1.captureAsync (67ce199dd294d443af2e989324be2214f25d91d4)
-- [ ] alt1.captureMultiAsync
-- [ ] alt1.bindGetRegionBuffer
+- [x] alt1.captureMultiAsync
+- [x] alt1.bindGetRegionBuffer
 
 # Alt1 Events
 
