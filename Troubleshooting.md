@@ -19,3 +19,7 @@ As a workaround, upgrade to at least commit [8eab6d9d21e95928267f106cc30f6722231
 ## Crash in DgKey
 
 Known issue that the overlay images are not retained. No fix is available at this time, although you could revert to [pre-overlayImage commit](2d36573285b87bef80fd255f6da07d1342f204a3)
+
+## XP Counter in AfkScape is not working
+
+Known issue due to unimplemented API. See [[App Compatibility]].
