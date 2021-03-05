@@ -10,11 +10,15 @@ Please follow the [[Installation Guide]] closely
 
 Please follow the [[Installation Guide]] closely
 
-## Clue solver is not working with `Reduce of empty array with no initial value`, `get_region_raw() missing 4 required positional arguments`
+## Clue solver is not working with `get_region_raw() missing 4 required positional arguments`
 
 This is due to a bug in Alt1 wrapper library itself. Upstream has been notified.
 
 As a workaround, upgrade to at least commit [8eab6d9d21e95928267f106cc30f6722231e943f](https://github.com/whs/runekit/commit/8eab6d9d21e95928267f106cc30f6722231e943f) as it would implement the missing API that would allow the wrapper library to use alternative codepath.
+
+## Clue solver is not working with `Reduce of empty array with no initial value`
+
+macOS: Known issue, use commit 0750ad3d7e42ee507f696e2fd362a3c153ac2b82 which was the last known version tested on a Mac.
 
 ## Crash in DgKey
 
