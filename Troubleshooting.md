@@ -3,7 +3,7 @@
 Linux:
 
 1. Ensure that your window manager use compositing.
-2. It has been reported that 1 do not fix it. RuneKit was developed on the [MATE Desktop Environment](https://mate-desktop.org) and is not tested on any other window manager
+2. It has been reported that 1 do not fix the problem. RuneKit was developed on the [MATE Desktop Environment](https://mate-desktop.org) and is not tested on any other window manager
 
 ## runekit._resources is missing
 
