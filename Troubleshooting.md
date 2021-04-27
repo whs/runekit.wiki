@@ -22,6 +22,7 @@ As a workaround, upgrade to at least commit [8eab6d9d21e95928267f106cc30f6722231
 ## Clue solver is not working with `Reduce of empty array with no initial value`
 
 macOS: Known issue, use commit 0750ad3d7e42ee507f696e2fd362a3c153ac2b82 which was the last known version tested on a Mac.
+May also occur in Linux
 
 ## Crash in DgKey
 
