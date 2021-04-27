@@ -20,6 +20,8 @@ The all-in-one clue solver. Simple click the unlock button when any treasure tri
 | Lockbox      | ✅     | ?      |
 | Towers       | ✅      | ?      |
 
+No click overlay on linux slide puzzles
+
 ## [AfkWarden](https://runeapps.org/apps/alt1/afkscape/appconfig.json)
 This app will alert whenever you have to click on runescape when doing anything afk.
 
