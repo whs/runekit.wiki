@@ -21,8 +21,8 @@ As a workaround, upgrade to at least commit [8eab6d9d21e95928267f106cc30f6722231
 
 ## Clue solver is not working with `Reduce of empty array with no initial value`
 
-macOS: Known issue, use commit 0750ad3d7e42ee507f696e2fd362a3c153ac2b82 which was the last known version tested on a Mac.
-May also occur in Linux
+macOS: Known issue, use commit [https://github.com/whs/runekit/tree/0750ad3d7e42ee507f696e2fd362a3c153ac2b82](0750ad3d7e42ee507f696e2fd362a3c153ac2b82) which was the last known version tested on a Mac.    
+May also occur in Linux when using AppImage up to and including [https://github.com/whs/runekit/releases/tag/continuous](Continuous Integration) - use commit [https://github.com/whs/runekit/tree/f9f02b11c815dcc2df83812f29f08d55cf549ab5](f9f02b11c815dcc2df83812f29f08d55cf549ab5) and build source instead.
 
 ## Crash in DgKey
 
