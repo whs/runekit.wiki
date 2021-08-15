@@ -2,9 +2,9 @@
 
 | Platform Feature        | Linux  | macOS  |
 | ----------------------- | ------ | ------ |
-| Instance change signals | ❌     | ❌     |
+| Instance change signals | ✅     | ❌     |
 
-Notify when game window is created/closed
+You can start RuneKit before starting RuneScape if this is supported
 
 ## Instance
 
@@ -27,5 +27,5 @@ Notify when game window is created/closed
 - **scalingChanged:** Signal fire when game window DPI is changed
 - **focusChanged:** Signal fire when game window changes to active or inactive
 - **set_taskbar_progress:** Set taskbar progression
-- **Window capture:** The implemented window capture method does capture the game window only. Can capture while window is obscured without image of other windows
+- **Window capture:**
   - macOS: Works but also capture window decoration
