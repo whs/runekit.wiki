@@ -1,3 +1,12 @@
+## Default apps is missing
+
+Clear the app list and restart RuneKit:
+
+- Delete ~/.config/cupco.de/
+- macOS only: Delete ~/Library/Preferences/cupco.de/RuneKit in addition to above
+
+`~` represent your home folder, typically /home/<username> on Linux and /Users/<username> on macOS
+
 ## My screen is blacked
 
 Linux:
