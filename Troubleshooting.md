@@ -7,7 +7,7 @@ Clear the app list and restart RuneKit:
 
 `~` represent your home folder, typically /home/<username> on Linux and /Users/<username> on macOS
 
-## My screen is blacked
+## My screen is blacked / Overlay doesn't work
 
 Linux:
 
