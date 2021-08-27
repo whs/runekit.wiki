@@ -15,6 +15,10 @@ Linux:
 2. If you use KDE, set rendering backend to Xrender
 3. Use [MATE Desktop Environment](https://mate-desktop.org) and is not tested on any other window manager
 
+## The app has been modified or damaged
+
+Don't double click the app! Follow the installation instruction.
+
 ## runekit._resources is missing
 
 Please follow the [[Installation Guide]] closely
