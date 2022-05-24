@@ -12,8 +12,7 @@ Clear the app list and restart RuneKit:
 Linux:
 
 1. Ensure that your window manager use compositing.
-2. If you use KDE, set rendering backend to Xrender
-3. Use [MATE Desktop Environment](https://mate-desktop.org) and is not tested on any other window manager
+2. Use [MATE Desktop Environment](https://mate-desktop.org) and is not tested on any other window manager
 
 ## The app has been modified or damaged
 
