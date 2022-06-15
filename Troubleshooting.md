@@ -44,3 +44,7 @@ Known issue that the overlay images are not retained. No fix is available at thi
 ## XP Counter in AfkScape is not working
 
 Known issue due to unimplemented API. See [[App Compatibility]].
+
+## Tools are blank / not loading
+[Example Image](https://imgur.com/a/iWNNIO3)
+(Unknown, contributions wanted)
