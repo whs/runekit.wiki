@@ -6,3 +6,6 @@ This wiki is open for anyone to contribute!
 * [[App Compatibility]]
 * [[Platform features]]
 * [[Implemented APIs]]
+
+* If you have issues with RuneKit, please try alt1-electron by Skillbert (Alt 1 developer)
+[Skillbert/alt1-electron](https://github.com/skillbert/alt1-electron)
